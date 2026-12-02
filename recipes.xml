@@ -9,7 +9,7 @@
 		<ingredients>
 			<ingredient>
 				<type>Fish</type>
-				<name>Salmon fillet</name>
+				<name>Salmon</name>
 				<amount>200</amount>
 				<unit>grams</unit>
 			</ingredient>
@@ -37,7 +37,7 @@
 				<unit>grams</unit>
 			</ingredient>
 			<ingredient>
-				<type>Carbs</type>
+				<type>Carb</type>
 				<name>Quinoa</name>
 				<amount>100</amount>
 				<unit>grams</unit>
@@ -95,7 +95,7 @@
 				<unit>package</unit>
 			</ingredient>
 			<ingredient>
-				<type>Sauce</type>
+				<type>Dairy</type>
 				<name>Whipped cream</name>
 				<amount>0.25</amount>
 				<unit>package</unit>
@@ -179,13 +179,13 @@
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Belpepper</name>
+				<name>Bell pepper</name>
 				<amount>0.5</amount>
 				<unit>unit</unit>
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Tomatoes</name>
+				<name>Tomato</name>
 				<amount>0.5</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -296,7 +296,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Dairy</type>
-				<name>Fresh mozzarella cheese</name>
+				<name>Mozzarella</name>
 				<amount>0.5</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -331,7 +331,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Tomatoes</name>
+				<name>Tomato</name>
 				<amount>100</amount>
 				<unit>grams</unit>
 			</ingredient>
@@ -505,7 +505,7 @@
 				<unit>package</unit>
 			</ingredient>
 			<ingredient>
-				<type>Sauce</type>
+				<type>Dairy</type>
 				<name>Whipped cream</name>
 				<amount>0.5</amount>
 				<unit>package</unit>
@@ -610,7 +610,7 @@
 		<dish>Tuna Salad</dish>
 		<ingredients>
 			<ingredient>
-				<type>Meat</type>
+				<type>Fish</type>
 				<name>Tuna</name>
 				<amount>100</amount>
 				<unit>grams</unit>
@@ -623,7 +623,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Dairy</type>
-				<name>Feta cheese</name>
+				<name>Feta</name>
 				<amount>0.5</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -676,7 +676,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Dairy</type>
-				<name>Parmazan cheese</name>
+				<name>Parmesan cheese</name>
 				<amount>0.5</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -740,7 +740,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Dairy</type>
-				<name>Mozzerella</name>
+				<name>Mozzarella</name>
 				<amount>1</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -757,7 +757,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Frozen spinache</name>
+				<name>Frozen spinach</name>
 				<amount>0.5</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -780,7 +780,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Brocolli</name>
+				<name>Broccoli</name>
 				<amount>0.5</amount>
 				<unit>unit</unit>
 			</ingredient>
@@ -844,7 +844,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Spinache</name>
+				<name>Spinach</name>
 				<amount>0.25</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -873,7 +873,7 @@
 		<ingredients>
 			<ingredient>
 				<type>Meat</type>
-				<name>Fallafel</name>
+				<name>Falafel</name>
 				<amount>0.5</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -902,7 +902,7 @@
 				<unit>package</unit>
 			</ingredient>
 			<ingredient>
-				<type>Sauce</type>
+				<type>Vegetable</type>
 				<name>Garlic</name>
 				<amount>0.25</amount>
 				<unit>package</unit>
@@ -967,7 +967,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Big tomato</name>
+				<name>Tomato</name>
 				<amount>0.5</amount>
 				<unit>unit</unit>
 			</ingredient>
@@ -1048,12 +1048,12 @@
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Cale</name>
+				<name>Kale</name>
 				<amount>50</amount>
 				<unit>grams</unit>
 			</ingredient>
 			<ingredient>
-				<type>Carb</type>
+				<type>Vegetable</type>
 				<name>Potato</name>
 				<amount>300</amount>
 				<unit>grams</unit>
@@ -1113,7 +1113,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Dairy</type>
-				<name>Parmasan cheese</name>
+				<name>Parmesan cheese</name>
 				<amount>0.5</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -1154,7 +1154,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Brocolli</name>
+				<name>Broccoli</name>
 				<amount>0.5</amount>
 				<unit>unit</unit>
 			</ingredient>
@@ -1164,7 +1164,7 @@
 		<dish>Rolls with Rice and Shrimps</dish>
 		<ingredients>
 			<ingredient>
-				<type>Meat</type>
+				<type>Seafood</type>
 				<name>Torpedo shrimps</name>
 				<amount>150</amount>
 				<unit>grams</unit>
@@ -1177,7 +1177,7 @@
 			</ingredient>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Carrots</name>
+				<name>Carrot</name>
 				<amount>100</amount>
 				<unit>grams</unit>
 			</ingredient>
@@ -1262,7 +1262,7 @@
 		<option>Salmon</option>
 		<ingredients>
 			<ingredient>
-				<type>Meat</type>
+				<type>Fish</type>
 				<name>Salmon</name>
 				<amount>1</amount>
 				<unit>package</unit>
@@ -1303,7 +1303,7 @@
 		</ingredients>
 	</OTHER>
 	<OTHER>
-		<option>Bread</option>
+		<option>Lunch bread</option>
 		<ingredients>
 			<ingredient>
 				<type>Bread</type>
@@ -1556,11 +1556,11 @@
 		</ingredients>
 	</OTHER>
 	<OTHER>
-		<option>Tomatoes</option>
+		<option>Tomato</option>
 		<ingredients>
 			<ingredient>
 				<type>Vegetable</type>
-				<name>Tomatoes</name>
+				<name>Tomato</name>
 				<amount>1</amount>
 				<unit>package</unit>
 			</ingredient>
@@ -1677,11 +1677,11 @@
 		</ingredients>
 	</OTHER>
 	<OTHER>
-		<option>Laundry Detergent</option>
+		<option>Laundry detergent</option>
 		<ingredients>
 			<ingredient>
 				<type>House</type>
-				<name>Soap</name>
+				<name>Laundry detergent</name>
 				<amount>1</amount>
 				<unit>unit</unit>
 			</ingredient>

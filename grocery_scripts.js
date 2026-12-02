@@ -96,7 +96,8 @@ xhttp.onload = function(){
 
 // This function calls the tables when the button is pressed to display the recipes and items
     function toggleDropdown(){
-        if (dropdownMenu.style.display === "block") {
+        const isOpen = dropdownMenu.style.display === "block";
+        if (isOpen) {
             dropdownMenu.style.display = "none";
         } 
         else {
@@ -104,6 +105,8 @@ xhttp.onload = function(){
             // We call the function to create the table on the HTML page
             menuFunction(menu);
         }
+        dropdownButton.setAttribute("aria-expanded", String(!isOpen));
+        dropdownButton.querySelector("span").textContent = isOpen ? "Show menu" : "Hide menu";
     }
 
 // HERE WE FILL UP THE SELECT ELEMENTS WITH DISHES AND OTHER GROCERY ITEM OPTIONS
@@ -121,10 +124,8 @@ xhttp.onload = function(){
             const dish = menu[i].getElementsByTagName("dish")[0].childNodes[0].nodeValue;
             // Create a element called option
             const option = document.createElement("option");
-            // Create a textnode with the information of the "dish" for each iteration of the loop
-            const optionText = document.createTextNode(dish);
-            // Append the dish info to the option element
-            option.appendChild(optionText);
+            option.value = dish;
+            option.textContent = dish === "None" ? "No meal" : dish;
             // Append the option data to the select element, which is displayed on the page
             select.appendChild(option);
         }  
@@ -136,8 +137,8 @@ xhttp.onload = function(){
         for (let i = 0; i < others.length; i++) {
             const item = others[i].getElementsByTagName("option")[0].textContent;
             const option = document.createElement("option");
-            const optionText = document.createTextNode(item);
-            option.appendChild(optionText);
+            option.value = item;
+            option.textContent = item === "None" ? "No extra item" : item;
             select.appendChild(option);
 
         }
@@ -204,7 +205,7 @@ xhttp.onload = function(){
         }
 // Next, we add the to be previewed ingredients to the previewDish HTML content
         // Create a string to store data and to display the sorted ingredient list
-        let previewDish = "<h2>Ingredient List:</h2>";
+        let previewDish = "<h2>Ingredients</h2>";
         // Initialize another loop to go over the properties of the sortedIngredients object
         // We do this for each type that is found in the sortedIngredients object
         for (const type in sortedIngredients) {
@@ -238,7 +239,7 @@ xhttp.onload = function(){
     // Execute the preview function, for the select elements containing the weekly dishes and the other items
     function seePreview(selectElements, selectOptions){
         // Get the selected dishes and other options as well as the week days from all select elements and store them in an array
-        const selectedDishes = [...selectElements, ...selectOptions].map((select) => select.value);
+        const selectedDishes = [...selectElements, ...selectOptions].map((select) => select.value === "None" ? "No meal" : select.value);
         const selectedDays = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
         // Create an object to store the ingredients sorted by their type, which we use later again
         let sortedIngredients = {};
@@ -440,7 +441,7 @@ xhttp.onload = function(){
         }        
 // Fourthly, we create the preview for the user to see the list on the web page
         // Start filling up the variable with a header 
-        previewContent = "<h2>Selected Dishes:</h2>";
+        previewContent = "<h2>Planned meals</h2>";
         // Start a loop over the selectedDishes array
         for (let i=0; i < 7 && i < selectedDishes.length; i++) {
             // Be sure to use backticks, dollar signs and curly braces when using the template literals
@@ -450,7 +451,7 @@ xhttp.onload = function(){
         }
         // Add the sorted ingredients to the preview HTML content
         // Add the second header to the previewContent string
-        previewContent += "<h2>Sorted Shopping List:</h2>";
+        previewContent += "<h2>Shopping list</h2>";
         // Initialize another loop to go over the properties of the sortedIngredients object
         for (const type in accumulatedIngredients) {
             // Add the type content to the string
@@ -485,7 +486,7 @@ xhttp.onload = function(){
             // Create an HTML template for the selected dishes and sorted list with checkboxes
             const htmlTemplate = `
                 <!DOCTYPE html>
-                <html>
+                <html lang="en">
                 <head>
                     <style>
                     ul {
@@ -494,7 +495,7 @@ xhttp.onload = function(){
                     </style>
                 </head>
                 <body>
-                    <h2>Selected Dishes:</h2>
+                    <h2>Planned meals</h2>
                     <ul>
                     ${selectedDays
                     // Extract the first 7 elements of the selectedDays array and create a new array for these entries
@@ -504,7 +505,7 @@ xhttp.onload = function(){
                         // Join all the HTML strings into a single string
                         .join('')}
                     </ul>
-                    <h2>Sorted Shopping List:</h2>
+                    <h2>Shopping list</h2>
                     ${Object.entries(accumulatedIngredients)
                         // Take the accumulatedIngredient object and convert it into key-value pairs (type and other data)
                         // Iterate over each pair and generate an HTML string for each type of ingredient
